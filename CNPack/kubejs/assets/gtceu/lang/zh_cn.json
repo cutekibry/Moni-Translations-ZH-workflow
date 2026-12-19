@@ -107,7 +107,7 @@
     "block.gtceu.antimatter_collider":"反物质对撞机",
     "block.gtceu.antimatter_manipulator":"反物质操控机",
     "block.gtceu.atmospheric_accumulator":"大气积蓄器",
-    "block.gtceu.battery_buffer.tooltip":"§cEach battery provides 2A input and 1A output!",
+    "block.gtceu.battery_buffer.tooltip":"§c每个电池提供2A输入和1A输出！",
     "block.gtceu.creative_chest":"创造模式量子箱",
     "block.gtceu.creative_data_multi":"全知研究信标",
     "block.gtceu.creative_energy":"无限GT能量单位发射器",
