@@ -23,7 +23,7 @@
     "tag.item.moni.output_hatch":"流体输出仓",
     "tag.item.moni.parallel_hatch":"并行控制仓",
     "tag.item.moni.rotor_holder":"转子支架",
-    "tag.item.moni.substation_input_hatch":"Substation Input Hatches",
-    "tag.item.moni.substation_output_hatch":"Substation Output Hatches",
+    "tag.item.moni.substation_input_hatch":"变电能源仓",
+    "tag.item.moni.substation_output_hatch":"变电动力仓",
     "tag.item.moni_quest.backpack":"背包"
 }

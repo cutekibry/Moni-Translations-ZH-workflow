@@ -77,7 +77,7 @@
     "microverse.monilabs.type.none":"无",
     "microverse.monilabs.type.normal":"普通",
     "microverse.monilabs.type.shattered":"破碎",
-    "monilabs.commands.helpexpert":"专家模式 - 困难选项, 启用了一些极限的GTm选项和一些其它修改",
+    "monilabs.commands.helpexpert":"专家模式 - 修改版的困难模式, 启用了一些更极端的格雷科技现代版选项和一些其它设置",
     "monilabs.commands.helphard":"困难模式 - 添加了更多的产线和流程, 移除了敌对神经网络与Moni币商店",
     "monilabs.commands.helpnormal":"普通模式 - 默认的模式",
     "monilabs.menu.SaveTmpModeFileAction.description":"保存整合包模式切换器（packmodeswitcher）读取的字母",
